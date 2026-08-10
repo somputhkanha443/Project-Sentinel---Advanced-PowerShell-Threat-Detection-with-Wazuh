@@ -1,0 +1,1 @@
+# Project-Sentinel---Advanced-PowerShell-Threat-Detection-with-Wazuh
